@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula Prática: Hospedagem com InfinityFree</title>
+    <link rel="stylesheet" href="./css/styel.css">
+</head>
+
+<body>
+
+    <main class="presentation">
+        <div class="presentation__icon">👩‍🏫</div>
+
+        <div class="presentation__slides-wrapper" id="slides-wrapper">
+
+           <article class="slide slide--active">
+                <header class="slide__header">
+                    <h1 class="slide__title">Publicação de Projetos Web</h1>
+                    <h2 class="slide__subtitle">Deploy de aplicações utilizando o InfinityFree</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__visual">📚</div>
+
+                    <div class="slide__text-box">
+                        <h3 class="slide__heading">Objetivo do Encontro</h3>
+                        <p class="slide__text">Vamos estudar a migração de um sistema do ambiente local (localhost) para a nuvem.</p>
+                        <p class="slide__text">O foco será compreender a configuração de domínios, integração de banco de dados e a transferência dos arquivos para o servidor, disponibilizando o projeto na internet.</p>
+                    </div>
+
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">1. O que é um Domínio?</h1>
+                    <h2 class="slide__subtitle">A identificação do seu projeto na rede</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__text-box slide__text-box--alt">
+                        <h3 class="slide__heading">Tradução de Endereços</h3>
+                        <p class="slide__text">Sua principal função é traduzir o endereço IP numérico do servidor para um nome textual de fácil memorização. Ex: <strong>seusite.com</strong>.</p>
+                        
+                        <p class="slide__text">A estrutura é dividida nas seguintes partes:</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item"><strong>SLD (Domínio de Segundo Nível):</strong> O nome da aplicação ou marca. Ex: <code>rastrocerto</code>.</li>
+                            <li class="slide__list-item"><strong>TLD (Domínio de Nível Superior):</strong> Indica a finalidade (<code>.com</code>, <code>.org</code>) ou o país de registro (<code>.br</code>, <code>.pt</code>).
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="slide__visual">🌐</div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">2. Criar Conta no InfinityFree</h1>
+                    <h2 class="slide__subtitle">Seu primeiro passo na hospedagem gratuita</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__visual">👤</div>
+                    <div class="slide__text-box">
+                        <h3 class="slide__heading">Procedimento de Cadastro:</h3>
+                        <p class="slide__text">O InfinityFree é uma plataforma de hospedagem de sites gratuita com
+                            suporte a PHP e bancos de dados MySQL.</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item">Acesse <code>infinityfree.com</code> e clique em 'Sign Up'.
+                            </li>
+                            <li class="slide__list-item">Preencha seus dados (email, senha).</li>
+                            <li class="slide__list-item">Confirme sua conta pelo email de verificação.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">3. Criar seu Endereço (Domínio)</h1>
+                    <h2 class="slide__subtitle">Reservando seu espaço na nuvem</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__text-box slide__text-box--alt">
+                        <h3 class="slide__heading">No plano gratuito...</h3>
+                        <p class="slide__text">Não usaremos um domínio <code>.com</code> ou <code>.com.br</code> pago.
+                            Vamos criar um subdomínio gratuito oferecido pela plataforma.</p>
+                        <p class="slide__text">Passo a passo no painel:</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item">No painel, clique em 'Create Account'.</li>
+                            <li class="slide__list-item">Escolha a opção 'Subdomain' e digite o nome do seu projeto (seu
+                                SLD).</li>
+                            <li class="slide__list-item">Escolha a extensão gratuita disponível (seu TLD, ex:
+                                <code>.epizy.com</code>).
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="slide__visual">📝</div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">4. Preparar o Banco de Dados</h1>
+                    <h2 class="slide__subtitle">Migrando seu banco local para a nuvem</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__visual">🗄️</div>
+                    <div class="slide__text-box">
+                        <h3 class="slide__heading">Vamos exportar e importar:</h3>
+                        <p class="slide__text">Se o seu site usa um banco de dados, precisamos migrá-lo do seu
+                            computador para o servidor.</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item"><strong>Exportar Local:</strong> No seu servidor local, exporte
+                                seu banco atual no formato <code>.sql</code>.</li>
+                            <li class="slide__list-item"><strong>Criar no Servidor:</strong> No cPanel do InfinityFree,
+                                vá em 'MySQL Databases' e crie um novo banco.</li>
+                            <li class="slide__list-item"><strong>Importar:</strong> Acesse o phpMyAdmin do InfinityFree,
+                                selecione seu banco e importe o arquivo <code>.sql</code>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">5. Configurar o Código</h1>
+                    <h2 class="slide__subtitle">No Visual Studio Code, vamos conectar!</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__text-box slide__text-box--alt">
+                        <h3 class="slide__heading">Atenção aos Detalhes:</h3>
+                        <p class="slide__text">O código local não funciona no servidor sem ajustes. Abra seu projeto no
+                            VS Code e localize seu arquivo de conexão (ex: <code>conexao.php</code>).</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item"><strong>Host:</strong> (ex: <code>sql123.epizy.com</code>)</li>
+                            <li class="slide__list-item"><strong>Usuário:</strong> (ex: <code>epiz_123456</code>)</li>
+                            <li class="slide__list-item"><strong>Senha:</strong> (A senha do seu painel)</li>
+                            <li class="slide__list-item"><strong>Nome do Banco:</strong> (O nome que você criou no
+                                servidor)</li>
+                        </ul>
+
+                        <div class="code-snippet">
+                            <pre><span class="code-snippet__keyword">&lt;?php</span>
+<span class="code-snippet__comment">// Conexão InfinityFree</span>
+<span class="code-snippet__variable">$host</span> = <span class="code-snippet__string">'sql123.epizy.com'</span>;
+<span class="code-snippet__variable">$user</span> = <span class="code-snippet__string">'epiz_123456'</span>;
+<span class="code-snippet__variable">$pass</span> = <span class="code-snippet__string">'sua_senha'</span>;
+<span class="code-snippet__variable">$db</span>   = <span class="code-snippet__string">'nome_do_banco'</span>;
+
+<span class="code-snippet__variable">$conn</span> = <span class="code-snippet__keyword">new</span> mysqli(<span class="code-snippet__variable">$host</span>, <span class="code-snippet__variable">$user</span>, <span class="code-snippet__variable">$pass</span>, <span class="code-snippet__variable">$db</span>);
+<span class="code-snippet__keyword">?&gt;</span></pre>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">6. Compactar o Código</h1>
+                    <h2 class="slide__subtitle">Prepare tudo para o envio</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__visual">📦</div>
+                    <div class="slide__text-box">
+                        <h3 class="slide__heading">Por que compactar?</h3>
+                        <p class="slide__text">Para facilitar e agilizar o envio de todos os arquivos do seu site, a
+                            melhor prática é usar um arquivo compactado.</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item">Selecione todos os arquivos e pastas do seu projeto local.</li>
+                            <li class="slide__list-item">Compacte-os em um único arquivo <strong>.zip</strong>.</li>
+                        </ul>
+                        <p class="slide__text"><em>Dica de Ouro: Compacte os arquivos diretamente, e não a pasta raiz,
+                                para evitar problemas na extração.</em></p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">7. O Deploy - htdocs</h1>
+                    <h2 class="slide__subtitle">A pasta sagrada do site</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__text-box slide__text-box--alt">
+                        <h3 class="slide__heading">Colocando o site no ar:</h3>
+                        <p class="slide__text">No painel do InfinityFree, acesse o 'Online File Manager'.</p>
+                        <ul class="slide__list">
+                            <li class="slide__list-item">Abra a pasta chamada <strong>htdocs</strong>. Os arquivos
+                                <em>precisam</em> ficar aqui.
+                            </li>
+                            <li class="slide__list-item">Apague os arquivos padrão que vêm nela.</li>
+                            <li class="slide__list-item">Faça o upload do seu arquivo <strong>.zip</strong>.</li>
+                            <li class="slide__list-item">Extraia o arquivo <code>.zip</code> garantindo que o
+                                <code>index.php</code> fique solto dentro da <code>htdocs</code>.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="slide__visual">📂</div>
+                </div>
+            </article>
+
+            <article class="slide">
+                <header class="slide__header">
+                    <h1 class="slide__title">A Hora da Verdade</h1>
+                    <h2 class="slide__subtitle">Tudo pronto! Hora de testar. 🎉</h2>
+                </header>
+                <div class="slide__content">
+                    <div class="slide__visual">🥇</div>
+                    <div class="slide__text-box">
+                        <h3 class="slide__heading">Ação Final!</h3>
+                        <p class="slide__text">Abra o navegador, digite o domínio que você criou lá no Slide 4 e veja o
+                            seu projeto ganhando vida na internet para qualquer pessoa acessar!</p>
+                        <p class="slide__text">Parabéns por completar esta jornada!</p>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <nav class="controls">
+            <button class="controls__btn controls__btn--prev" id="btn-prev">Anterior</button>
+            <div class="controls__progress" id="progress-container">
+            </div>
+            <button class="controls__btn controls__btn--next" id="btn-next">Próximo</button>
+        </nav>
+    </main>
+
+    <script src="js/script.js"></script>
+
+</html>
